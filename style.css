@@ -1,0 +1,75 @@
+:root {
+  --pierre: #f1f2ee;
+  --encre: #1f2522;
+  --pin: #a9713f;
+  --pin-sombre: #8a5a31;
+  --olive: #5f6a47;
+  --brume: #cdd3cb;
+  --titre: Optima, Candara, "Segoe UI", "Noto Sans", sans-serif;
+  --texte: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--pierre); color: var(--encre); }
+
+body {
+  margin: 0;
+  font-family: var(--texte);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+.tasseaux {
+  height: clamp(72px, 14vw, 132px);
+  background:
+    linear-gradient(to bottom, transparent 70%, rgba(31, 37, 34, .18)),
+    repeating-linear-gradient(90deg,
+      var(--pin) 0 22px,
+      var(--pin-sombre) 22px 24px,
+      var(--pierre) 24px 34px);
+}
+
+main {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+}
+
+h1, h2 {
+  font-family: var(--titre);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: .01em;
+}
+
+h1 { font-size: clamp(2rem, 5vw, 2.75rem); margin: 0 0 .75rem; }
+h2 { font-size: 1.3rem; margin: 2.5rem 0 .5rem; color: var(--olive); }
+
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.2rem; }
+li { margin-bottom: .35rem; }
+
+.chapo { font-size: 1.25rem; color: var(--olive); }
+
+a { color: var(--encre); text-decoration-color: var(--pin); text-underline-offset: .2em; text-decoration-thickness: 2px; }
+a:hover { color: var(--pin-sombre); }
+a:focus-visible { outline: 3px solid var(--pin); outline-offset: 3px; border-radius: 2px; }
+
+.langue {
+  margin-top: 3.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--brume);
+}
+
+footer {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.5rem 3rem;
+  font-family: var(--titre);
+  font-size: .95rem;
+  color: var(--olive);
+  border-top: 1px solid var(--brume);
+}
+
+footer a { margin-right: 1.25rem; }
